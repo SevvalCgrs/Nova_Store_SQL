@@ -12,5 +12,7 @@ Proje İçeriği
 Depodaki Dosyalar
 
 • ŞevvalYusraÇağraş_NovaStore_Proje.sql: Tüm DDL, DML, DQL, View ve Backup komutlarını içeren SQL betiği.
+
 • ŞevvalYusraÇağraş_NovaStore_Proje.docx: Sorguların açıklamalarını ve ekran görüntülerini içeren proje raporu.
+
 • ŞevvalYusraÇağraş_NovaStore_Proje.png: Tablolar arası ilişkileri gösteren veri tabanı diyagramı.
